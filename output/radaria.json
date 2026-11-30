@@ -2,6 +2,80 @@
   "contract_version": "2.0",
   "items": [
     {
+      "id": "guid:https://github.blog/changelog/2026-11-30-automation-and-more-in-github-copilot-for-jetbrains",
+      "titulo": {
+        "pt": "Automação e novidades no GitHub Copilot para JetBrains",
+        "en": "Automation and more in GitHub Copilot for JetBrains"
+      },
+      "fonte": "GitHub Copilot Changelog",
+      "data": "2026-11-30T19:59:59+00:00",
+      "categoria": {
+        "pt": [
+          "Agentes de IA",
+          "Automação de desenvolvimento",
+          "Modelos de programação",
+          "MCP"
+        ],
+        "en": [
+          "AI agents",
+          "Development automation",
+          "Coding models",
+          "MCP"
+        ]
+      },
+      "resumo": {
+        "pt": "O GitHub Copilot para JetBrains adiciona tarefas automatizadas agendadas, mais opções de modelos para o agente, continuidade de sessões entre aplicativos e melhorias de confiabilidade.",
+        "en": "GitHub Copilot for JetBrains adds scheduled automated tasks, more model options for the agent, session continuity across apps, and reliability improvements."
+      },
+      "novidade_principal": {
+        "pt": "A versão introduz automações recorrentes em prévia, permite configurar modelos Microsoft Foundry e Azure OpenAI com esforço de raciocínio selecionável, e torna geralmente disponível a integração MCP nativa em IDEs JetBrains 2026.1 ou posteriores.",
+        "en": "The release introduces recurring automations in preview, lets users configure Microsoft Foundry and Azure OpenAI models with selectable reasoning effort, and makes the built-in MCP integration generally available in JetBrains IDEs 2026.1 and later."
+      },
+      "relevancia": {
+        "pt": "As mudanças afetam diretamente a configuração e a operação de agentes de programação: tarefas recorrentes, escolha de modelos e ferramentas MCP ampliam os fluxos automatizados, enquanto a continuidade de sessões e as correções de confiabilidade reduzem interrupções.",
+        "en": "These changes directly affect how coding agents are configured and operated: recurring tasks, model selection, and MCP tools expand automated workflows, while session continuity and reliability fixes reduce interruptions."
+      },
+      "url": "https://github.blog/changelog/2026-11-30-automation-and-more-in-github-copilot-for-jetbrains",
+      "processado_em": "2026-11-30T22:30:18.585032+00:00"
+    },
+    {
+      "id": "guid:https://github.blog/?p=100505",
+      "titulo": {
+        "pt": "Mais agentes, menos pontos cegos: por dentro da revisão de código do GitHub Copilot",
+        "en": "More agents, fewer blind spots: Inside GitHub Copilot code review"
+      },
+      "fonte": "GitHub Copilot Blog",
+      "data": "2026-11-30T17:30:00+00:00",
+      "categoria": {
+        "pt": [
+          "Agentes de IA",
+          "Revisão de código",
+          "Evals",
+          "Orquestração multiagente"
+        ],
+        "en": [
+          "AI agents",
+          "Code review",
+          "Evals",
+          "Multi-agent orchestration"
+        ]
+      },
+      "resumo": {
+        "pt": "O GitHub explica como combinar revisores de código baseados em agentes, inclusive modelos diferentes, para aumentar a detecção de bugs e consolidar os achados em uma revisão útil.",
+        "en": "GitHub explains how to combine agent-based code reviewers, including different models, to catch more bugs and consolidate findings into a useful review."
+      },
+      "novidade_principal": {
+        "pt": "A abordagem executa revisores independentes em paralelo e combina os resultados por votação ou agregação agentiva. Em experimentos online, o nível Max alcançou recall de 67% para bugs, contra 57% no Lite, com custo mediano de US$ 7,90 e 12 minutos por revisão; misturar modelos elevou em 4,9 pontos percentuais a detecção de bugs críticos no ReviewBench em comparação a repetir um único modelo no mesmo orçamento.",
+        "en": "The approach runs independent reviewers in parallel and combines results through voting or agentic aggregation. In online experiments, the Max tier reached 67% bug recall versus 57% for Lite, at a median cost of $7.90 and 12 minutes per review; mixing models raised critical-bug detection on ReviewBench by 4.9 percentage points compared with repeatedly running one model at the same budget."
+      },
+      "relevancia": {
+        "pt": "O relato oferece dados de produção e decisões concretas para projetar revisores agentivos: diversidade entre modelos pode complementar capacidades, enquanto votação controla custo e latência e agregação com agente melhora a filtragem de falsos positivos. Também mostra que recall, precisão, custo e tempo precisam ser avaliados em conjunto.",
+        "en": "The report provides production data and concrete design choices for agentic reviewers: model diversity can provide complementary capabilities, while voting controls cost and latency and agentic aggregation improves false-positive filtering. It also shows that recall, precision, cost, and time need to be evaluated together."
+      },
+      "url": "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
+      "processado_em": "2026-11-30T22:30:58.399698+00:00"
+    },
+    {
       "id": "guid:https://github.blog/changelog/2026-11-25-copilot-code-review-billing-will-default-to-the-organization",
       "titulo": {
         "pt": "Cobrança do Copilot code review passará a ser da organização por padrão",
@@ -237,6 +311,43 @@
       },
       "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
       "processado_em": "2026-11-25T17:03:39.559790+00:00"
+    },
+    {
+      "id": "url:https://developers.openai.com/blog/building-security-review-into-your-sdlc-with-codex-security",
+      "titulo": {
+        "pt": "Integrando revisão de segurança ao ciclo de desenvolvimento com Codex Security",
+        "en": "Building security review into your SDLC with Codex Security"
+      },
+      "fonte": "OpenAI Developers",
+      "data": "2026-11-23T00:00:00Z",
+      "categoria": {
+        "pt": [
+          "Codex",
+          "Agentes de IA",
+          "Segurança",
+          "Ciclo de desenvolvimento de software"
+        ],
+        "en": [
+          "Codex",
+          "AI agents",
+          "Security",
+          "Software development lifecycle"
+        ]
+      },
+      "resumo": {
+        "pt": "Apresentar princípios e fluxos de trabalho para incorporar revisão de segurança baseada em agentes ao desenvolvimento, pull requests e CI/CD.",
+        "en": "Present principles and workflows for incorporating agent-based security review into development, pull requests, and CI/CD."
+      },
+      "novidade_principal": {
+        "pt": "O guia combina contexto específico do sistema, integração durante o desenvolvimento, escopo e limiares de risco configuráveis e achados inspecionáveis; também mostra como executar varreduras e triagem com Codex Security e CLI.",
+        "en": "The guide combines system-specific context, review during development, configurable scope and risk thresholds, and inspectable findings; it also shows how to run scans and triage with Codex Security and its CLI."
+      },
+      "relevancia": {
+        "pt": "Oferece práticas aplicáveis para governar agentes que revisam código: fornecer modelos de ameaça atualizados, limitar a análise ao escopo apropriado e exigir evidências claras para decisões humanas.",
+        "en": "It offers applicable practices for governing code-review agents: provide current threat models, limit analysis to the appropriate scope, and require clear evidence for human decisions."
+      },
+      "url": "https://developers.openai.com/blog/building-security-review-into-your-sdlc-with-codex-security",
+      "processado_em": "2026-11-30T22:21:26.173530+00:00"
     },
     {
       "id": "guid:https://developers.googleblog.com/did-the-user-ask-for-this-securing-ai-agents-against-intent-hijacking-with-semantic-governance-policies",
