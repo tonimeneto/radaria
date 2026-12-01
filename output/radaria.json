@@ -2,6 +2,68 @@
   "contract_version": "2.0",
   "items": [
     {
+      "id": "guid:https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity",
+      "titulo": {
+        "pt": "Curadoria de dados científicos e verificação de citações com Google Antigravity",
+        "en": "Accurate scientific data curation and citation verification with Google Antigravity"
+      },
+      "fonte": "Google DeepMind",
+      "data": "2026-12-01T16:58:29+00:00",
+      "categoria": {
+        "pt": [
+          "Ciência"
+        ],
+        "en": [
+          "Science"
+        ]
+      },
+      "resumo": {
+        "pt": "O Google DeepMind lançou skills do Antigravity para localizar artigos, extrair dados de textos e suplementos e verificar citações. No teste de existência de referências com 969 citações, o Citation Checker obteve 90,2% de precisão e 70,1% de recall.",
+        "en": "Google DeepMind released Antigravity skills to find papers, extract data from papers and supplements, and verify citations. In a reference existence test with 969 citations, Citation Checker achieved 90.2% precision and 70.1% recall."
+      },
+      "novidade_principal": {
+        "pt": "A verificação separa a existência da referência da checagem de que a fonte sustenta a afirmação atribuída a ela.",
+        "en": "The workflow separates checking that a reference exists from checking whether the source supports the claim attributed to it."
+      },
+      "relevancia": {
+        "pt": "A divisão oferece um desenho reutilizável para avaliar respostas com fontes em RAG, com métricas por etapa e evidências que uma pessoa pode inspecionar.",
+        "en": "This separation offers a reusable design for evaluating sourced RAG answers, with per-stage metrics and evidence a person can inspect."
+      },
+      "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+      "processado_em": "2026-12-01T19:52:53.063210+00:00"
+    },
+    {
+      "id": "guid:https://openai.com/index/openai-aws-reinvent-2026",
+      "titulo": {
+        "pt": "OpenAI e AWS ampliam parceria na re:Invent",
+        "en": "OpenAI and AWS expand partnership at re:Invent"
+      },
+      "fonte": "OpenAI News",
+      "data": "2026-12-01T16:30:00+00:00",
+      "categoria": {
+        "pt": [
+          "Empresa"
+        ],
+        "en": [
+          "Company"
+        ]
+      },
+      "resumo": {
+        "pt": "O anúncio reúne o uso do Codex no Amazon Bedrock, a prévia pública de Bedrock Managed Agents for OpenAI e uma integração anunciada entre AWS Continuum e Codex para revisar correções de segurança.",
+        "en": "The announcement covers Codex on Amazon Bedrock, the public preview of Bedrock Managed Agents for OpenAI, and a planned integration between AWS Continuum and Codex for reviewing security fixes."
+      },
+      "novidade_principal": {
+        "pt": "A integração anunciada prevê levar ao Codex o achado do Continuum e as evidências que o sustentam, para o desenvolvedor adaptar a correção e testar regressões antes do merge.",
+        "en": "The planned integration brings a Continuum finding and its supporting evidence into Codex so developers can adapt the fix and test for regressions before merging."
+      },
+      "relevancia": {
+        "pt": "É um exemplo de fluxo defensivo em que evidências do ambiente, validação da correção e decisão humana têm etapas explícitas.",
+        "en": "It illustrates a defensive workflow with explicit stages for environment evidence, fix verification, and human decision-making."
+      },
+      "url": "https://openai.com/index/openai-aws-reinvent-2026",
+      "processado_em": "2026-12-01T19:53:20.299768+00:00"
+    },
+    {
       "id": "guid:https://github.blog/changelog/2026-11-30-automation-and-more-in-github-copilot-for-jetbrains",
       "titulo": {
         "pt": "Automação e novidades no GitHub Copilot para JetBrains",
@@ -76,6 +138,37 @@
       "processado_em": "2026-11-30T22:30:58.399698+00:00"
     },
     {
+      "id": "url:https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan",
+      "titulo": {
+        "pt": "Como os agentes estão mudando a engenharia de software",
+        "en": "How agents are reshaping software engineering"
+      },
+      "fonte": "Google",
+      "data": "2026-11-30T00:00:00+00:00",
+      "categoria": {
+        "pt": [
+          "Ferramentas para desenvolvedores"
+        ],
+        "en": [
+          "Developer tools"
+        ]
+      },
+      "resumo": {
+        "pt": "O líder do Antigravity descreve a troca de modelos durante uma tarefa e a execução paralela em workspaces isolados com agentes verificadores.",
+        "en": "Antigravity’s lead describes switching models within a task and running parallel work in isolated workspaces with verifier agents."
+      },
+      "novidade_principal": {
+        "pt": "No Terminal-Bench 4.0, o Google relata que o Orchestrator quase igualou a taxa de sucesso do Carbon, terminando 19% mais rápido e usando 24% menos cota.",
+        "en": "On Terminal-Bench 4.0, Google reports that Orchestrator nearly matched Carbon’s success rate while finishing 19% faster and using 24% less quota."
+      },
+      "relevancia": {
+        "pt": "Dá uma referência para avaliar roteamento de modelos por etapa e verificação separada em tarefas de código longas.",
+        "en": "It provides a reference for evaluating per-stage model routing and separate verification in long coding tasks."
+      },
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+      "processado_em": "2026-12-01T19:54:13.702453+00:00"
+    },
+    {
       "id": "guid:https://github.blog/changelog/2026-11-25-copilot-code-review-billing-will-default-to-the-organization",
       "titulo": {
         "pt": "Cobrança do Copilot code review passará a ser da organização por padrão",
@@ -142,6 +235,37 @@
       },
       "url": "https://github.blog/ai-and-ml/github-copilot/how-to-choose-the-next-safe-step-in-application-modernization/",
       "processado_em": "2026-11-26T17:05:21.667086+00:00"
+    },
+    {
+      "id": "url:https://anthropic.com/research/migrating-api-to-rust",
+      "titulo": {
+        "pt": "Como a Anthropic migrou a Messages API para Rust",
+        "en": "Migrating our Messages API to Rust"
+      },
+      "fonte": "Anthropic",
+      "data": "2026-11-25T00:00:00+00:00",
+      "categoria": {
+        "pt": [
+          "Engenharia"
+        ],
+        "en": [
+          "Engineering"
+        ]
+      },
+      "resumo": {
+        "pt": "A Anthropic usou tráfego real espelhado para comparar as implementações em Python e Rust. Os testes já passavam em cerca de 98% dos casos, mas inicialmente só cerca de um quarto das entradas de produção coincidiam.",
+        "en": "Anthropic used mirrored live traffic to compare its Python and Rust implementations. About 98% of tests already passed, but initially only about a quarter of production inputs matched."
+      },
+      "novidade_principal": {
+        "pt": "Uma única inferência alimentava as duas versões. Checkpoints antes e depois da chamada agrupavam divergências sem expor o texto das requisições aos agentes que investigavam as causas.",
+        "en": "One inference fed both versions. Checkpoints before and after the call grouped mismatches without exposing request text to the agents investigating the causes."
+      },
+      "relevancia": {
+        "pt": "O método permite testar a paridade de componentes determinísticos em sistemas com LLM, mesmo quando a geração varia entre chamadas.",
+        "en": "The method enables parity testing of deterministic components in LLM systems even when generation varies across calls."
+      },
+      "url": "https://www.anthropic.com/research/migrating-api-to-rust",
+      "processado_em": "2026-12-01T19:54:14.824454+00:00"
     },
     {
       "id": "guid:https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity",
@@ -247,6 +371,37 @@
       "processado_em": "2026-11-25T17:02:01.696016+00:00"
     },
     {
+      "id": "url:https://claude.com/resources/articles/skills-over-mcp-tasks-and-more",
+      "titulo": {
+        "pt": "Servidores MCP já podem distribuir skills e executar tarefas com Claude",
+        "en": "MCP servers can now ship skills, run tasks, and more with Claude"
+      },
+      "fonte": "Anthropic",
+      "data": "2026-11-24T00:00:00+00:00",
+      "categoria": {
+        "pt": [
+          "Atualizações de produto"
+        ],
+        "en": [
+          "Product updates"
+        ]
+      },
+      "resumo": {
+        "pt": "Claude e Claude Code receberam a beta pública de Skills over MCP. O anúncio também descreve Tasks para operações em segundo plano e Elicitation para pedir uma informação ou decisão durante uma chamada.",
+        "en": "Claude and Claude Code received the public beta of Skills over MCP. The announcement also describes Tasks for background operations and Elicitation for requesting input or a decision during a call."
+      },
+      "novidade_principal": {
+        "pt": "O servidor pode distribuir ferramentas e orientações juntas. O cliente carrega a skill sob demanda e recebe suas atualizações com o servidor.",
+        "en": "A server can distribute tools and guidance together. The client loads the skill on demand and receives its updates with the server."
+      },
+      "relevancia": {
+        "pt": "Mostra como limitar o contexto inicial, distribuir instruções de domínio e manter pontos de decisão humana em integrações MCP de longa duração.",
+        "en": "It shows how to limit initial context, distribute domain guidance, and retain human decision points in long-running MCP integrations."
+      },
+      "url": "https://claude.com/resources/articles/skills-over-mcp-tasks-and-more",
+      "processado_em": "2026-12-01T19:54:15.633193+00:00"
+    },
+    {
       "id": "guid:https://openai.com/index/introducing-shirudo",
       "titulo": {
         "pt": "OpenAI e Cisco apresentam Shirudo para proteção temporária de serviços Linux",
@@ -313,6 +468,37 @@
       "processado_em": "2026-11-25T17:03:39.559790+00:00"
     },
     {
+      "id": "url:https://claude.com/resources/articles/introducing-claude-ship",
+      "titulo": {
+        "pt": "Conheça o Claude Ship",
+        "en": "Introducing Claude Ship"
+      },
+      "fonte": "Anthropic",
+      "data": "2026-11-23T00:00:00+00:00",
+      "categoria": {
+        "pt": [
+          "Atualizações de produto"
+        ],
+        "en": [
+          "Product updates"
+        ]
+      },
+      "resumo": {
+        "pt": "O Claude Ship combina Code Review com as betas PR Steward, para tratar feedback e falhas de checks, e Claude Approvals, para decidir se um pull request exige revisão humana.",
+        "en": "Claude Ship combines Code Review with two betas: PR Steward, which addresses feedback and failing checks, and Claude Approvals, which decides whether a pull request requires human review."
+      },
+      "novidade_principal": {
+        "pt": "A política de aprovação fica no repositório e pode operar em modo de observação antes de integrar a proteção de branch.",
+        "en": "The approval policy lives in the repository and can run in observe-only mode before being integrated into branch protection."
+      },
+      "relevancia": {
+        "pt": "Oferece uma referência para testar novas regras de aprovação sobre pull requests reais e integrar agentes aos controles de merge existentes.",
+        "en": "It offers a reference for testing new approval rules on real pull requests and integrating agents with existing merge controls."
+      },
+      "url": "https://claude.com/resources/articles/introducing-claude-ship",
+      "processado_em": "2026-12-01T19:54:16.384740+00:00"
+    },
+    {
       "id": "url:https://developers.openai.com/blog/building-security-review-into-your-sdlc-with-codex-security",
       "titulo": {
         "pt": "Integrando revisão de segurança ao ciclo de desenvolvimento com Codex Security",
@@ -348,6 +534,37 @@
       },
       "url": "https://developers.openai.com/blog/building-security-review-into-your-sdlc-with-codex-security",
       "processado_em": "2026-11-30T22:21:26.173530+00:00"
+    },
+    {
+      "id": "url:https://github.com/openai/codex/releases/tag/rust-v0.172.0",
+      "titulo": {
+        "pt": "Codex CLI 0.172.0",
+        "en": "Release 0.172.0"
+      },
+      "fonte": "OpenAI",
+      "data": "2026-11-23T00:00:00+00:00",
+      "categoria": {
+        "pt": [
+          "Lançamento"
+        ],
+        "en": [
+          "Release"
+        ]
+      },
+      "resumo": {
+        "pt": "O Codex passou a iniciar sob demanda os servidores MCP opcionais via stdio e a permitir configurar revisores de aprovação por ferramenta dos apps conectados.",
+        "en": "Codex now starts optional stdio MCP servers on demand and supports configuring approval reviewers per connected app tool."
+      },
+      "novidade_principal": {
+        "pt": "A aprovação pode variar entre ferramentas do mesmo app, enquanto servidores MCP opcionais aguardam o primeiro uso para iniciar.",
+        "en": "Approval handling can vary across tools from the same app, while optional MCP servers wait until first use to start."
+      },
+      "relevancia": {
+        "pt": "Permite alinhar aprovações ao risco de cada ferramenta e reduzir o trabalho de inicialização em ambientes com vários servidores MCP.",
+        "en": "It lets teams match approvals to each tool’s risk and reduce startup work in environments with multiple MCP servers."
+      },
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.172.0",
+      "processado_em": "2026-12-01T19:54:17.112260+00:00"
     },
     {
       "id": "guid:https://developers.googleblog.com/did-the-user-ask-for-this-securing-ai-agents-against-intent-hijacking-with-semantic-governance-policies",
@@ -933,6 +1150,68 @@
       },
       "url": "https://openai.com/index/managing-frontier-ai-risk",
       "processado_em": "2026-11-25T17:13:46.289696+00:00"
+    },
+    {
+      "id": "url:https://commandline.microsoft.com/introducing-agent-controls-an-enterprise-control-plane-for-agent-behavior",
+      "titulo": {
+        "pt": "Microsoft apresenta agent controls, um plano de controle para agentes",
+        "en": "Introducing agent controls: An enterprise control plane for agent behavior"
+      },
+      "fonte": "Microsoft",
+      "data": "2026-11-18T00:00:00+00:00",
+      "categoria": {
+        "pt": [
+          "Governança de agentes"
+        ],
+        "en": [
+          "Agent governance"
+        ]
+      },
+      "resumo": {
+        "pt": "O serviço do Azure entrou em prévia pública para avaliar políticas de agentes em pontos do ciclo de execução como entrada, chamadas de ferramentas e saída.",
+        "en": "The Azure service entered public preview for evaluating agent policies at runtime points such as input, tool calls, and output."
+      },
+      "novidade_principal": {
+        "pt": "Agent Hooks padroniza onde intervir. O Agent Control Specification define o contrato de avaliação, que pode combinar regras determinísticas e classificadores antes de o runtime aplicar a decisão.",
+        "en": "Agent Hooks standardizes where to intervene. The Agent Control Specification defines the evaluation contract, which can combine deterministic rules and classifiers before the runtime enforces the decision."
+      },
+      "relevancia": {
+        "pt": "Dá uma referência para separar propostas do modelo, avaliação de política e execução autorizada em runtimes diferentes.",
+        "en": "It provides a reference for separating model proposals, policy evaluation, and authorized execution across runtimes."
+      },
+      "url": "https://commandline.microsoft.com/introducing-agent-controls-an-enterprise-control-plane-for-agent-behavior/",
+      "processado_em": "2026-12-01T19:54:17.939556+00:00"
+    },
+    {
+      "id": "url:https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon",
+      "titulo": {
+        "pt": "Google apresenta o Gemini 4 Neon",
+        "en": "Introducing Gemini 4 Neon"
+      },
+      "fonte": "Google",
+      "data": "2026-11-18T00:00:00+00:00",
+      "categoria": {
+        "pt": [
+          "Modelos Gemini"
+        ],
+        "en": [
+          "Gemini models"
+        ]
+      },
+      "resumo": {
+        "pt": "O Google lançou o Gemini 4 Neon na Gemini API com janela de um milhão de tokens e quatro níveis de raciocínio. A publicação reporta 65,2% no Terminal-Bench 4.1.",
+        "en": "Google released Gemini 4 Neon in the Gemini API with a one-million-token context window and four thinking levels. The announcement reports 65.2% on Terminal-Bench 4.1."
+      },
+      "novidade_principal": {
+        "pt": "O Neon acrescenta à família Gemini 4 um modelo voltado a tarefas complexas e frequentes de código, com ajuste do esforço de raciocínio.",
+        "en": "Neon adds a model to the Gemini 4 family designed for complex, frequent coding workloads with adjustable reasoning effort."
+      },
+      "relevancia": {
+        "pt": "Oferece um ponto de comparação para avaliar desempenho e custo de diferentes níveis de raciocínio em tarefas de programação com ferramentas.",
+        "en": "It offers a comparison point for evaluating performance and cost across thinking levels in tool-using coding tasks."
+      },
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/",
+      "processado_em": "2026-12-01T19:54:18.666876+00:00"
     },
     {
       "id": "guid:https://openai.com/index/advancing-chip-design-with-our-models",
