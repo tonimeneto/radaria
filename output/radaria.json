@@ -2,6 +2,326 @@
   "contract_version": "2.0",
   "items": [
     {
+      "id": "guid:https://openai.com/index/mazda-openai-automotive-design-astra",
+      "titulo": {
+        "pt": "Como Mazda e OpenAI estão repensando o design automotivo com Astra",
+        "en": "How Mazda and OpenAI are rethinking automotive design with Astra"
+      },
+      "fonte": "OpenAI News",
+      "data": "2026-12-09T16:00:00+00:00",
+      "categoria": {
+        "pt": [
+          "Adoção de IA"
+        ],
+        "en": [
+          "AI Adoption"
+        ]
+      },
+      "resumo": {
+        "pt": "Astra usou skills com diretrizes de engenharia, ferramentas CAD e simulações para iterar projetos de componentes automotivos. Equipes de agentes compartilharam resultados e combinaram alterações para otimizar a aerodinâmica de um veículo inteiro.",
+        "en": "Astra used skills containing engineering guidelines, CAD tools, and simulations to iterate on automotive components. Agent teams shared results and combined changes to optimize whole-vehicle aerodynamics."
+      },
+      "novidade_principal": {
+        "pt": "O fluxo combina busca agêntica, simulação física e modelos substitutos para avaliar mais projetos. Um modelo substituto treinado em simulações reduziu o erro médio de previsão de arrasto para 1,14% com dados de 67 carros; a equipe destaca que previsões aproximadas precisam de validação por simulação de alta fidelidade.",
+        "en": "The workflow combines agentic search, physics simulations, and surrogate models to evaluate more designs. A surrogate trained on simulation data reduced mean drag-prediction error to 1.14% using data from 67 cars; the team notes that approximate predictions need high-fidelity simulation validation."
+      },
+      "relevancia": {
+        "pt": "Mostra uma arquitetura híbrida em que agentes propõem e coordenam mudanças, enquanto ferramentas determinísticas avaliam restrições e resultados. A validação independente evita otimizar erros do modelo substituto.",
+        "en": "It illustrates a hybrid architecture in which agents propose and coordinate changes while deterministic tools evaluate constraints and results. Independent validation helps prevent optimization against surrogate-model errors."
+      },
+      "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+      "processado_em": "2026-12-10T12:37:15.001867+00:00"
+    },
+    {
+      "id": "guid:https://developers.googleblog.com/announcing-adk-for-kotlin-20-graph-based-workflows-and-production-ready-agents-for-the-jvm",
+      "titulo": {
+        "pt": "ADK para Kotlin 2.0: fluxos em grafo e agentes prontos para produção na JVM",
+        "en": "ADK for Kotlin 2.0: Graph-Based Workflows and Production-Ready Agents for the JVM"
+      },
+      "fonte": "Google Developers Blog",
+      "data": "2026-12-09T00:00:00+00:00",
+      "categoria": {
+        "pt": [
+          "Agentes e orquestração"
+        ],
+        "en": [
+          "Agents and orchestration"
+        ]
+      },
+      "resumo": {
+        "pt": "O ADK para Kotlin 2.0 introduz uma DSL de fluxos em grafo com execução paralela, junções, ramificações, loops, retries, timeouts e pausa para revisão humana. Também amplia modelos e ferramentas, integração com MCP, persistência de sessões e rastreamento por OpenTelemetry.",
+        "en": "ADK for Kotlin 2.0 introduces a graph-workflow DSL with parallel execution, joins, branches, loops, retries, timeouts, and pauses for human review. It also expands model and tool support, MCP integration, session persistence, and OpenTelemetry tracing."
+      },
+      "novidade_principal": {
+        "pt": "A arquitetura separa política de negócio em nós determinísticos e interpretação de linguagem em agentes LLM, com checkpoints que permitem retomar o grafo após uma decisão humana. Há 26 exemplos de fluxos com equivalentes de interoperabilidade em Java.",
+        "en": "The architecture keeps business policy in deterministic nodes and language interpretation in LLM agents, with checkpoints that resume the graph after a human decision. It includes 26 workflow examples with Java interoperability counterparts."
+      },
+      "relevancia": {
+        "pt": "Oferece padrões concretos para orquestração controlada, supervisão humana, observabilidade e integração de agentes com lógica verificável no Ecossistema DEV.",
+        "en": "It provides concrete patterns for controlled orchestration, human oversight, observability, and integration of agents with verifiable logic in the DEV Ecosystem."
+      },
+      "url": "https://developers.googleblog.com/announcing-adk-for-kotlin-20-graph-based-workflows-and-production-ready-agents-for-the-jvm/",
+      "processado_em": "2026-12-10T12:38:44.155450+00:00"
+    },
+    {
+      "id": "guid:https://openai.com/index/vulnerability-response-with-ai",
+      "titulo": {
+        "pt": "Escalando uma resposta coordenada a vulnerabilidades críticas",
+        "en": "Scaling a coordinated response to critical vulnerabilities"
+      },
+      "fonte": "OpenAI News",
+      "data": "2026-12-08T18:00:00+00:00",
+      "categoria": {
+        "pt": [
+          "Segurança"
+        ],
+        "en": [
+          "Security"
+        ]
+      },
+      "resumo": {
+        "pt": "OpenAI descreve o uso de Codex para rastrear o alcance de uma vulnerabilidade em produtos que compartilham componentes, comparar versões e configurações e testar proteções temporárias antes da disponibilização de um patch.",
+        "en": "OpenAI describes using Codex to trace a vulnerability across products that share components, compare versions and configurations, and test temporary protections before a patch is available."
+      },
+      "novidade_principal": {
+        "pt": "Na investigação NemesIIS, a equipe analisou binários de Exchange e SharePoint e verificou separadamente os resultados em ambientes controlados; a diferença entre execução remota sem autenticação e exploração que exige conta alterou a priorização da resposta.",
+        "en": "In the NemesIIS investigation, the team analyzed Exchange and SharePoint binaries and independently verified findings in controlled environments; the difference between unauthenticated remote execution and exploitation requiring an account changed response priorities."
+      },
+      "relevancia": {
+        "pt": "Demonstra um fluxo de segurança assistido por agente que liga descoberta, análise de exposição por configuração, validação independente, mitigação provisória e divulgação coordenada.",
+        "en": "It demonstrates an agent-assisted security workflow linking discovery, configuration-specific exposure analysis, independent validation, temporary mitigation, and coordinated disclosure."
+      },
+      "url": "https://openai.com/index/vulnerability-response-with-ai",
+      "processado_em": "2026-12-10T12:39:46.621140+00:00"
+    },
+    {
+      "id": "guid:https://developers.googleblog.com/on-device-structured-decisions-in-google-ai-edge-gallery",
+      "titulo": {
+        "pt": "Decisões estruturadas no dispositivo com Google AI Edge Gallery",
+        "en": "On-device structured decisions in Google AI Edge Gallery"
+      },
+      "fonte": "Google Developers Blog",
+      "data": "2026-12-08T00:00:00+00:00",
+      "categoria": {
+        "pt": [
+          "Modelos e APIs",
+          "Arquitetura híbrida"
+        ],
+        "en": [
+          "Models and APIs",
+          "Hybrid architecture"
+        ]
+      },
+      "resumo": {
+        "pt": "Google apresenta decisões locais Boolean, Choice e Score em uma passagem do modelo, sem geração token a token, por meio de ML Kit no Android e MediaPipe Tasks em outras plataformas. As saídas incluem probabilidades calibradas e confiança normalizada.",
+        "en": "Google introduces local Boolean, Choice, and Score decisions in one model pass, without token-by-token generation, through ML Kit on Android and MediaPipe Tasks across other platforms. Outputs include calibrated probabilities and normalized confidence."
+      },
+      "novidade_principal": {
+        "pt": "O mecanismo permite classificar ações e aplicar regras multimodais em milissegundos, inclusive offline. O exemplo combina avaliação probabilística com verificações determinísticas de nitidez e movimento e encaminha decisões de baixa confiança a um modelo na nuvem.",
+        "en": "The mechanism ranks actions and evaluates multimodal rules in milliseconds, including offline. The example pairs probabilistic evaluation with deterministic sharpness and motion checks and routes low-confidence decisions to a cloud model."
+      },
+      "relevancia": {
+        "pt": "Apresenta um padrão aplicável de roteamento entre modelos locais e remotos, com limiares de confiança e guardas determinísticas para automação de baixa latência.",
+        "en": "It presents an applicable routing pattern between local and remote models, with confidence thresholds and deterministic guards for low-latency automation."
+      },
+      "url": "https://developers.googleblog.com/on-device-structured-decisions-in-google-ai-edge-gallery/",
+      "processado_em": "2026-12-10T12:41:10.242382+00:00"
+    },
+    {
+      "id": "guid:https://developers.googleblog.com/securing-machine-to-machine-access-to-gemini-enterprise-agents",
+      "titulo": {
+        "pt": "Protegendo acesso entre máquinas a agentes do Gemini Enterprise",
+        "en": "Securing machine-to-machine access to Gemini Enterprise agents"
+      },
+      "fonte": "Google Developers Blog",
+      "data": "2026-12-08T00:00:00+00:00",
+      "categoria": {
+        "pt": [
+          "Segurança de agentes",
+          "Governança"
+        ],
+        "en": [
+          "Agent security",
+          "Governance"
+        ]
+      },
+      "resumo": {
+        "pt": "Google descreve três padrões de autenticação sem chaves estáticas para serviços que chamam agentes do Gemini Enterprise: identidade direta no Google Cloud, federação de identidade externa e federação com impersonação de Service Account.",
+        "en": "Google describes three keyless authentication patterns for services calling Gemini Enterprise agents: direct Google Cloud identity, external workload identity federation, and federation with Service Account impersonation."
+      },
+      "novidade_principal": {
+        "pt": "O controle exige duas permissões independentes: acesso ao projeto para alcançar a API e acesso IAM ao agente específico. O exemplo verifica que uma identidade autorizada para o agente de TI recebe erro 403 ao chamar um agente financeiro no mesmo aplicativo.",
+        "en": "Access requires two independent permissions: project access to reach the API and IAM access to the specific agent. The example verifies that an identity authorized for the IT agent gets a 403 when calling a finance agent in the same app."
+      },
+      "relevancia": {
+        "pt": "Fornece um modelo verificável de menor privilégio para agentes invocados por CI/CD, serviços e orquestradores, com identidades de curta duração e isolamento entre agentes.",
+        "en": "It provides a verifiable least-privilege model for agents invoked by CI/CD, services, and orchestrators, using short-lived identities and isolation between agents."
+      },
+      "url": "https://developers.googleblog.com/securing-machine-to-machine-access-to-gemini-enterprise-agents/",
+      "processado_em": "2026-12-10T12:41:40.000456+00:00"
+    },
+    {
+      "id": "guid:https://developers.googleblog.com/bringing-health-ai-to-the-edge-with-medgemma-2",
+      "titulo": {
+        "pt": "Levando IA de saúde ao dispositivo com MedGemma 2",
+        "en": "Bringing Health AI to the Edge with MedGemma 2"
+      },
+      "fonte": "Google Developers Blog",
+      "data": "2026-12-08T00:00:00+00:00",
+      "categoria": {
+        "pt": [
+          "RAG",
+          "Modelos locais"
+        ],
+        "en": [
+          "RAG",
+          "Local models"
+        ]
+      },
+      "resumo": {
+        "pt": "Google demonstra MedGemma 2 E4B com recuperação de documentos locais indexados por EmbeddingGemma 2, respostas com citações e execução totalmente offline. LiteRT-LM empacota modelo quantizado e componentes multimodais para várias plataformas.",
+        "en": "Google demonstrates MedGemma 2 E4B with local document retrieval indexed by EmbeddingGemma 2, cited answers, and fully offline operation. LiteRT-LM packages the quantized model and multimodal components for multiple platforms."
+      },
+      "novidade_principal": {
+        "pt": "A atualização de referências pode exigir apenas nova indexação e validação, sem alterar a lógica do aplicativo nem refazer o fine-tuning. O modelo E4B quantizado em precisão mista usa cerca de 4 a 5 GB de RAM ativa.",
+        "en": "Updating references may require only reindexing and validation, without changing application logic or repeating fine-tuning. The mixed-precision quantized E4B model uses about 4 to 5 GB of active RAM."
+      },
+      "relevancia": {
+        "pt": "O caso ilustra RAG local com citações verificáveis, gestão separada de documentos e modelo e implantação em ambientes com conectividade limitada; o domínio clínico exige validação específica antes de uso.",
+        "en": "The case illustrates local RAG with verifiable citations, separate management of documents and model, and deployment in low-connectivity environments; clinical use requires domain-specific validation."
+      },
+      "url": "https://developers.googleblog.com/bringing-health-ai-to-the-edge-with-medgemma-2/",
+      "processado_em": "2026-12-10T12:42:32.946617+00:00"
+    },
+    {
+      "id": "guid:https://developers.googleblog.com/evaluating-personal-ai-agents-with-longitudinal-simulation",
+      "titulo": {
+        "pt": "Simulações longitudinais para avaliar agentes de IA em saúde",
+        "en": "Longitudinal simulations for evaluating AI health agents"
+      },
+      "fonte": "Google Developers Blog",
+      "data": "2026-12-07T00:00:00+00:00",
+      "categoria": {
+        "pt": [
+          "Evals",
+          "Memória e estado de agentes"
+        ],
+        "en": [
+          "Evals",
+          "Agent memory and state"
+        ]
+      },
+      "resumo": {
+        "pt": "Google testa o código de produção de um agente de saúde por semanas simuladas, preservando prompts, memória e ferramentas. A simulação troca apenas o relógio por um virtual e usa banco isolado, usuários sintéticos e eventos programados.",
+        "en": "Google tests the production code of a health agent over simulated weeks, preserving its prompts, memory, and tools. The simulation replaces only the clock with a virtual one and uses an isolated database, synthetic users, and scheduled events."
+      },
+      "novidade_principal": {
+        "pt": "Snapshots permitem retomar um ponto de falha sem repetir toda a execução. Um avaliador empacotado como skill lê resumos e trechos de logs, julga cada decisão apenas com informações disponíveis naquele momento e exige referência à mensagem e à chamada de ferramenta correspondente.",
+        "en": "Snapshots allow resuming at a failure point without replaying the whole run. A judge packaged as a skill reads summaries and relevant log excerpts, assesses each decision using only information available at that time, and requires references to the corresponding message and tool call."
+      },
+      "relevancia": {
+        "pt": "Oferece um método concreto para detectar falhas de memória, notificações inoportunas e discrepâncias entre resposta e ação que evals de turno único não revelam.",
+        "en": "It offers a concrete method to detect memory failures, poorly timed notifications, and mismatches between replies and actions that single-turn evals miss."
+      },
+      "url": "https://developers.googleblog.com/evaluating-personal-ai-agents-with-longitudinal-simulation/",
+      "processado_em": "2026-12-10T12:43:03.234404+00:00"
+    },
+    {
+      "id": "guid:https://openai.com/index/how-we-measure-alignment",
+      "titulo": {
+        "pt": "Como medimos o alinhamento",
+        "en": "How we measure alignment"
+      },
+      "fonte": "OpenAI News",
+      "data": "2026-12-03T12:00:00+00:00",
+      "categoria": {
+        "pt": [
+          "Segurança e alinhamento"
+        ],
+        "en": [
+          "Safety and Alignment"
+        ]
+      },
+      "resumo": {
+        "pt": "OpenAI organiza a medição de alinhamento em três abordagens complementares: evals estáticas de riscos conhecidos, observação de comportamento em produção e agentes de IA que buscam falhas de forma adversarial.",
+        "en": "OpenAI organizes alignment measurement into three complementary approaches: static evals for known risks, observation of behavior in production, and AI agents that adversarially seek failures."
+      },
+      "novidade_principal": {
+        "pt": "O texto explicita o que cada evidência pode demonstrar: testes repetíveis podem sofrer manipulação e não generalizar; produção revela falhas inesperadas, mas dificulta comparação e pode ocultar riscos raros; busca adversarial encontra falhas, mas não estima sua frequência real.",
+        "en": "The article clarifies what each kind of evidence can show: repeatable tests can be gamed and may not generalize; production reveals unexpected failures but complicates comparison and can miss rare risks; adversarial search finds failures but does not estimate their real-world frequency."
+      },
+      "relevancia": {
+        "pt": "Ajuda a desenhar validação de agentes com fontes de evidência complementares e limites explícitos para cada métrica, evitando tratar um único benchmark como garantia de comportamento.",
+        "en": "It helps design agent validation using complementary evidence sources and explicit limits for each metric, avoiding reliance on a single benchmark as a guarantee of behavior."
+      },
+      "url": "https://openai.com/index/how-we-measure-alignment",
+      "processado_em": "2026-12-10T12:44:02.358609+00:00"
+    },
+    {
+      "id": "guid:https://developers.googleblog.com/catch-token-misuse-with-agent-anomaly-detection",
+      "titulo": {
+        "pt": "Detectando uso indevido de tokens com Agent Anomaly Detection",
+        "en": "Catch token misuse with Agent Anomaly Detection"
+      },
+      "fonte": "Google Developers Blog",
+      "data": "2026-12-03T00:00:00+00:00",
+      "categoria": {
+        "pt": [
+          "Observabilidade",
+          "Segurança de agentes"
+        ],
+        "en": [
+          "Observability",
+          "Agent security"
+        ]
+      },
+      "resumo": {
+        "pt": "Google apresenta um detector de sessões de agentes que desperdiçam tokens por picos de saída, resumos recursivos ou loops sem entrega. A análise ocorre em segundo plano sobre traces e logs do ADK.",
+        "en": "Google introduces a detector for agent sessions that waste tokens through output spikes, recursive summaries, or loops without a deliverable. It analyzes ADK traces and logs in the background."
+      },
+      "novidade_principal": {
+        "pt": "Um filtro estatístico barato seleciona sessões suspeitas para avaliação semântica por LLM, distinguindo abuso de uso legítimo intenso. Em teste simulado, o recall subiu de 29% para 76% e a precisão de 94% para 98%, sem falsos positivos nos usuários intensivos honestos.",
+        "en": "A low-cost statistical filter selects suspicious sessions for semantic LLM review, distinguishing abuse from legitimate heavy use. In a simulated test, recall rose from 29% to 76% and precision from 94% to 98%, with no false positives among honest power users."
+      },
+      "relevancia": {
+        "pt": "Mostra uma arquitetura prática de observabilidade em duas etapas para controlar custos e loops de agentes sem depender de limites brutos de tokens.",
+        "en": "It shows a practical two-stage observability architecture for controlling agent costs and loops without relying on blunt token caps."
+      },
+      "url": "https://developers.googleblog.com/catch-token-misuse-with-agent-anomaly-detection/",
+      "processado_em": "2026-12-10T12:44:27.648668+00:00"
+    },
+    {
+      "id": "guid:https://developers.googleblog.com/bringing-google-antigravity-to-your-eclipse-ide",
+      "titulo": {
+        "pt": "Google Antigravity chega ao Eclipse IDE",
+        "en": "Bringing Google Antigravity to Your Eclipse IDE!"
+      },
+      "fonte": "Google Developers Blog",
+      "data": "2026-12-03T00:00:00+00:00",
+      "categoria": {
+        "pt": [
+          "Ferramentas de IA para desenvolvimento"
+        ],
+        "en": [
+          "AI development tools"
+        ]
+      },
+      "resumo": {
+        "pt": "A extensão Antigravity para Eclipse integra agentes de programação, planos interativos e subagentes em sandboxes ao ambiente de desenvolvimento. Sugestões podem ser revisadas no comparador nativo com aceitação, rejeição e desfazer por etapa.",
+        "en": "The Antigravity extension for Eclipse integrates coding agents, interactive plans, and sandboxed subagents into the development environment. Suggestions can be reviewed in the native compare editor with stepwise acceptance, rejection, and undo."
+      },
+      "novidade_principal": {
+        "pt": "A integração respeita confiança de workspace e pasta, preserva buffers não salvos e edições simultâneas, mantém revisões pendentes após reiniciar a IDE e permite trazer saídas recentes do terminal para o contexto do agente.",
+        "en": "The integration respects workspace and folder trust, preserves unsaved buffers and concurrent edits, retains pending reviews across IDE restarts, and can bring recent terminal output into the agent context."
+      },
+      "relevancia": {
+        "pt": "Traz controles concretos para integrar agentes de programação à IDE sem sobrescrever trabalho em andamento e com revisão granular das alterações.",
+        "en": "It provides concrete controls for integrating coding agents into an IDE while preserving in-progress work and allowing granular review of changes."
+      },
+      "url": "https://developers.googleblog.com/bringing-google-antigravity-to-your-eclipse-ide/",
+      "processado_em": "2026-12-10T12:44:49.623639+00:00"
+    },
+    {
       "id": "guid:https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity",
       "titulo": {
         "pt": "Curadoria de dados científicos e verificação de citações com Google Antigravity",
